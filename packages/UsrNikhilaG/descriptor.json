@@ -3,15 +3,15 @@
     "UId": "190d7a21-9464-46fe-b6cc-8144cda25ead",
     "Name": "UsrNikhilaG",
     "Type": 1,
-    "ModifiedOnUtc": "\/Date(1731959136000)\/",
+    "ModifiedOnUtc": "\/Date(1797232226000)\/",
     "Maintainer": "Customer",
     "ProjectPath": "Files/UsrNikhilaG.csproj",
+    "Description": "#OriginalMaintainer:Customer",
     "DependsOn": [
       {
         "UId": "06d9ef10-51d8-122c-8933-9212e84236c9",
         "PackageVersion": "7.8.0",
-        "Name": "CrtBase",
-        "Type": 1
+        "Name": "CrtBase"
       }
     ]
   }
