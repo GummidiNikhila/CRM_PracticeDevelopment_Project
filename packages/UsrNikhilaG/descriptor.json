@@ -6,6 +6,13 @@
     "ModifiedOnUtc": "\/Date(1731959136000)\/",
     "Maintainer": "Customer",
     "ProjectPath": "Files/UsrNikhilaG.csproj",
-    "DependsOn": []
+    "DependsOn": [
+      {
+        "UId": "06d9ef10-51d8-122c-8933-9212e84236c9",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtBase",
+        "Type": 1
+      }
+    ]
   }
 }
