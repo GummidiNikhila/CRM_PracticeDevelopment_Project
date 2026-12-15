@@ -1,0 +1,21 @@
+﻿{
+  "Descriptor": {
+    "UId": "3ec44137-d5cc-4f06-8ad5-29aff2a38737",
+    "Name": "SysSettings_CurrentPackageId",
+    "ModifiedOnUtc": "\/Date(1797325185000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "27aeadd6-d508-4572-8061-5b55b667c902",
+      "Name": "SysSettings"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "4302630a-52c9-43c3-91d4-710461665fb0",
+      "A2": "UsrYachtRelatedPage",
+      "A5": "6f71e54c-1960-40c9-94f6-073fd67699ab",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "5530927f-22ea-e7c9-4ccf-506d3a6c2ed2",
+      "B8": "0.0.0.0",
+      "AD1": "75a3a77d-5f5d-42f4-b882-501f0be462e1",
+      "AD2": "EntitySchemaManager",
+      "AD3": "RelatedPage",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "Pages": [
+          {
+            "UId": "756d3d6d-ce5e-4115-9284-c2a3279ff299",
+            "PageSchemaUId": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+            "IsDefault": true
+          }
+        ]
+      }
+    }
+  }
+}

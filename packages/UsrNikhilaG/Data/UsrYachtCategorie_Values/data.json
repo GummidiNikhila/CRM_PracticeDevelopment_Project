@@ -1,0 +1,84 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "4b1bcf27-2fbc-4e94-9fd2-ed22160e48c8"
+        },
+        {
+          "SchemaColumnUId": "6d1075d4-e2e2-4dcb-b954-368d2177cf97",
+          "Value": "#00ACC1"
+        },
+        {
+          "SchemaColumnUId": "6ee57e58-5a10-4aaa-8325-301ec6dba4eb",
+          "Value": "Ocean-worthy"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "4bda1176-4906-4b94-8d10-90f23eaf59d4"
+        },
+        {
+          "SchemaColumnUId": "6d1075d4-e2e2-4dcb-b954-368d2177cf97",
+          "Value": "#E53935"
+        },
+        {
+          "SchemaColumnUId": "6ee57e58-5a10-4aaa-8325-301ec6dba4eb",
+          "Value": "Double-deck"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "6b4f0d7c-a288-4f4d-aa13-40f9f9f646bb"
+        },
+        {
+          "SchemaColumnUId": "6d1075d4-e2e2-4dcb-b954-368d2177cf97",
+          "Value": "#FFB300"
+        },
+        {
+          "SchemaColumnUId": "6ee57e58-5a10-4aaa-8325-301ec6dba4eb",
+          "Value": "Luxury"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "9439ff52-83ed-4f45-bbc6-46b55515c943"
+        },
+        {
+          "SchemaColumnUId": "6d1075d4-e2e2-4dcb-b954-368d2177cf97",
+          "Value": "#1E88E5"
+        },
+        {
+          "SchemaColumnUId": "6ee57e58-5a10-4aaa-8325-301ec6dba4eb",
+          "Value": "Seaworthy"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "a4f43914-5e36-4e5d-93bc-e00c327c9011"
+        },
+        {
+          "SchemaColumnUId": "6d1075d4-e2e2-4dcb-b954-368d2177cf97",
+          "Value": "#43A047"
+        },
+        {
+          "SchemaColumnUId": "6ee57e58-5a10-4aaa-8325-301ec6dba4eb",
+          "Value": "Budget"
+        }
+      ]
+    }
+  ]
+}

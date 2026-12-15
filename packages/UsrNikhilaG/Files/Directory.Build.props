@@ -1,6 +1,11 @@
 <Project>
 	<ItemGroup Label="Entity Files" Condition="'$(PkgPath)' != ''">
+		<Compile Include="$(PkgPath)/UsrNikhilaG/Schemas/UsrCategoryInYacht/UsrCategoryInYacht.cs" Condition="Exists('$(PkgPath)/UsrNikhilaG/Schemas/UsrCategoryInYacht/UsrCategoryInYacht.cs')" />
+		<Compile Include="$(PkgPath)/UsrNikhilaG/Schemas/UsrDriveType/UsrDriveType.cs" Condition="Exists('$(PkgPath)/UsrNikhilaG/Schemas/UsrDriveType/UsrDriveType.cs')" />
 		<Compile Include="$(PkgPath)/UsrNikhilaG/Schemas/UsrTrafficLights/UsrTrafficLights.cs" Condition="Exists('$(PkgPath)/UsrNikhilaG/Schemas/UsrTrafficLights/UsrTrafficLights.cs')" />
 		<Compile Include="$(PkgPath)/UsrNikhilaG/Schemas/UsrVwContactAgeDays/UsrVwContactAgeDays.cs" Condition="Exists('$(PkgPath)/UsrNikhilaG/Schemas/UsrVwContactAgeDays/UsrVwContactAgeDays.cs')" />
+		<Compile Include="$(PkgPath)/UsrNikhilaG/Schemas/UsrYacht/UsrYacht.cs" Condition="Exists('$(PkgPath)/UsrNikhilaG/Schemas/UsrYacht/UsrYacht.cs')" />
+		<Compile Include="$(PkgPath)/UsrNikhilaG/Schemas/UsrYachtCategorie/UsrYachtCategorie.cs" Condition="Exists('$(PkgPath)/UsrNikhilaG/Schemas/UsrYachtCategorie/UsrYachtCategorie.cs')" />
+		<Compile Include="$(PkgPath)/UsrNikhilaG/Schemas/UsrYachtStatus/UsrYachtStatus.cs" Condition="Exists('$(PkgPath)/UsrNikhilaG/Schemas/UsrYachtStatus/UsrYachtStatus.cs')" />
 	</ItemGroup>
 </Project>
