@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "b7b01916-9a3e-4f11-98de-13f14b6a3d12",
+    "Name": "UsrVwContactAgeDays",
+    "ModifiedOnUtc": "\/Date(1797317981000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Age in days",
+    "DependsOn": []
+  }
+}

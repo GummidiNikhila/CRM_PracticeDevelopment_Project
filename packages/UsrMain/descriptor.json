@@ -1,0 +1,18 @@
+﻿{
+  "Descriptor": {
+    "UId": "c1c53af0-19d7-493a-84e6-431672eb50ca",
+    "Name": "UsrMain",
+    "Type": 1,
+    "ModifiedOnUtc": "\/Date(1797315228000)\/",
+    "Maintainer": "Customer",
+    "ProjectPath": "Files/UsrMain.csproj",
+    "DependsOn": [
+      {
+        "UId": "2ecba2bd-b810-47a5-a1b1-08c888529d6c",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtCustomer360App",
+        "Type": 1
+      }
+    ]
+  }
+}
