@@ -33,18 +33,40 @@ define("UsrYacht_ListPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 							"dataValueType": 1
 						},
 						{
-							"id": "c8689d78-80ba-4e71-8cf2-fa478e3be5bc",
-							"code": "PDS_CreatedOn",
-							"caption": "#ResourceString(PDS_CreatedOn)#",
-							"dataValueType": 7
-						},
-						{
-							"id": "fd4b3485-a46e-4219-b775-adef1210fe51",
-							"code": "PDS_CreatedBy",
-							"caption": "#ResourceString(PDS_CreatedBy)#",
+							"id": "c795893f-a6d7-461d-8004-3b17e6cdb2f5",
+							"code": "PDS_UsrStatus",
+							"caption": "#ResourceString(PDS_UsrStatus)#",
 							"dataValueType": 10
 						},
-					]
+						{
+							"id": "c8df00ab-7412-4a30-9ea0-4ca25e1435d9",
+							"code": "PDS_UsrPricePerDay",
+							"caption": "#ResourceString(PDS_UsrPricePerDay)#",
+							"dataValueType": 6
+						},
+						{
+							"id": "7907e7d5-20d3-4353-875f-6973f84ed200",
+							"code": "PDS_UsrManager",
+							"caption": "#ResourceString(PDS_UsrManager)#",
+							"dataValueType": 10
+						}
+					],
+					"features": {
+						"rows": {
+							"selection": false
+						},
+						"editable": {
+							"enable": false,
+							"itemsCreation": false,
+							"floatingEditPanel": false
+						},
+						"columns": {
+							"sorting": true,
+							"dragging": true,
+							"resizing": true,
+							"adding": false
+						}
+					}
 				}
 			},
 			{
@@ -87,6 +109,21 @@ define("UsrYacht_ListPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"PDS_CreatedBy": {
 						"modelConfig": {
 							"path": "PDS.CreatedBy"
+						}
+					},
+					"PDS_UsrStatus": {
+						"modelConfig": {
+							"path": "PDS.UsrStatus"
+						}
+					},
+					"PDS_UsrPricePerDay": {
+						"modelConfig": {
+							"path": "PDS.UsrPricePerDay"
+						}
+					},
+					"PDS_UsrManager": {
+						"modelConfig": {
+							"path": "PDS.UsrManager"
 						}
 					}
 				}

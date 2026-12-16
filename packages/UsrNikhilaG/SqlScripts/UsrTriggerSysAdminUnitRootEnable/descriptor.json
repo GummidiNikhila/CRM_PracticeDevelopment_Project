@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "27971cda-8525-49f1-a0aa-11198fb58375",
+    "Name": "UsrTriggerSysAdminUnitRootEnable",
+    "DBEngineType": 0,
+    "InstallType": 2,
+    "ModifiedOnUtc": "\/Date(1797394207000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

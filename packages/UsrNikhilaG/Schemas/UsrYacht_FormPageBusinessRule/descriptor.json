@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "9f6660b3-8566-4c46-aea7-3e863810fa42",
+    "Name": "UsrYacht_FormPageBusinessRule",
+    "ModifiedOnUtc": "\/Date(1797394069000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Yachts form page (Business rules)",
+    "DependsOn": []
+  }
+}

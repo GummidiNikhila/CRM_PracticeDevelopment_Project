@@ -2,13 +2,12 @@
   "Descriptor": {
     "UId": "75a3a77d-5f5d-42f4-b882-501f0be462e1",
     "Name": "UsrYacht",
-    "ModifiedOnUtc": "\/Date(1797337279000)\/",
+    "ModifiedOnUtc": "\/Date(1797406162000)\/",
     "Parent": {
       "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
       "Name": "BaseEntity"
     },
     "ManagerName": "EntitySchemaManager",
-    "Caption": "Yachts",
-    "DependsOn": []
+    "Caption": "Yachts"
   }
 }
