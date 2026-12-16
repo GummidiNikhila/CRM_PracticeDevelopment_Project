@@ -1,6 +1,14 @@
-define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_ARGS*/()/**SCHEMA_ARGS*/ {
+define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DEPS*/, function/**SCHEMA_ARGS*/(sdk)/**SCHEMA_ARGS*/ {
 	return {
 		viewConfigDiff: /**SCHEMA_VIEW_CONFIG_DIFF*/[
+			{
+				"operation": "merge",
+				"name": "SaveButton",
+				"values": {
+					"size": "large",
+					"iconPosition": "only-text"
+				}
+			},
 			{
 				"operation": "merge",
 				"name": "GeneralInfoTabContainer",
@@ -20,6 +28,26 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"borderRadius": "none",
 					"alignItems": "stretch"
 				}
+			},
+			{
+				"operation": "insert",
+				"name": "PushMeButton",
+				"values": {
+					"type": "crt.Button",
+					"caption": "#ResourceString(PushMeButton_caption)#",
+					"color": "outline",
+					"size": "large",
+					"clicked": {
+						"request": "usr.PushButtonRequest"
+					},
+					"iconPosition": "left-icon",
+					"visible": true,
+					"clickMode": "default",
+					"icon": "copilot-rewrite-friendly-icon"
+				},
+				"parentName": "ActionButtonsContainer",
+				"propertyName": "items",
+				"index": 0
 			},
 			{
 				"operation": "insert",
@@ -114,6 +142,29 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 				"parentName": "SideAreaProfileContainer",
 				"propertyName": "items",
 				"index": 3
+			},
+			{
+				"operation": "insert",
+				"name": "UsrTicketPrice",
+				"values": {
+					"type": "crt.NumberInput",
+					"label": "$Resources.Strings.PDS_UsrTicketPrice_h0ik8ip",
+					"control": "$PDS_UsrTicketPrice_h0ik8ip",
+					"readonly": false,
+					"placeholder": "",
+					"labelPosition": "auto",
+					"tooltip": "",
+					"visible": false,
+					"layoutConfig": {
+						"column": 1,
+						"colSpan": 1,
+						"row": 5,
+						"rowSpan": 1
+					}
+				},
+				"parentName": "SideAreaProfileContainer",
+				"propertyName": "items",
+				"index": 4
 			},
 			{
 				"operation": "insert",
@@ -326,20 +377,26 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 			},
 			{
 				"operation": "insert",
-				"name": "UsrTicketPrice",
+				"name": "CaptainEmail",
 				"values": {
-					"type": "crt.NumberInput",
-					"label": "$Resources.Strings.PDS_UsrTicketPrice_h0ik8ip",
-					"control": "$PDS_UsrTicketPrice_h0ik8ip",
-					"readonly": false,
-					"placeholder": "",
+					"layoutConfig": {
+						"column": 1,
+						"row": 6,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.EmailInput",
+					"label": "#ResourceString(CaptainEmail_label)#",
 					"labelPosition": "auto",
+					"control": "$UsrCaptainEmail",
+					"readonly": true,
+					"placeholder": "",
 					"tooltip": "",
-					"visible": false
+					"visible": true
 				},
-				"parentName": "GeneralInfoTab",
+				"parentName": "GeneralInfoTabContainer",
 				"propertyName": "items",
-				"index": 1
+				"index": 9
 			}
 		]/**SCHEMA_VIEW_CONFIG_DIFF*/,
 		viewModelConfigDiff: /**SCHEMA_VIEW_MODEL_CONFIG_DIFF*/[
@@ -352,6 +409,15 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"UsrLength": {
 						"modelConfig": {
 							"path": "PDS.UsrLength"
+						},
+						"validators": {
+							"MySuperValidator": {
+								"type": "usr.YTValidator",
+								"params": {
+									"settingCode": "UsrYachtMinimumLength",
+									"message": "#ResourceString(LengthCannotBeLess)#"
+								}
+							}
 						}
 					},
 					"UsrCaptain": {
@@ -402,6 +468,15 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"PDS_UsrPrice_vk9kql4": {
 						"modelConfig": {
 							"path": "PDS.UsrPricePerDay"
+						},
+						"validators": {
+							"MySuperValidator": {
+								"type": "usr.YTValidator",
+								"params": {
+									"settingCode": "UsrYachtminPrice",
+									"message": "#ResourceString(PriceCannotBeLess)#"
+								}
+							}
 						}
 					},
 					"UsrManager_List": {
@@ -462,6 +537,11 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 						"modelConfig": {
 							"path": "PDS.UsrTicketPrice"
 						}
+					},
+					"UsrCaptainEmail": {
+						"modelConfig": {
+							"path": "PDS.UsrCaptainEmail"
+						}
 					}
 				}
 			}
@@ -488,6 +568,10 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 								"UsrStatusDescription": {
 									"path": "UsrStatus.Description",
 									"type": "ForwardReference"
+								},
+								"UsrCaptainEmail": {
+									"path": "UsrCaptain.Email",
+									"type": "ForwardReference"
 								}
 							}
 						},
@@ -496,8 +580,75 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 				}
 			}
 		]/**SCHEMA_MODEL_CONFIG_DIFF*/,
-		handlers: /**SCHEMA_HANDLERS*/[]/**SCHEMA_HANDLERS*/,
+		handlers: /**SCHEMA_HANDLERS*/[
+			{
+				/* Handler 1: our own (custom) request, sent by the "Push me" button */
+				request: "usr.PushButtonRequest",
+				handler: async (request, next) => {
+					console.log("Button works...");
+					Terrasoft.showInformation("My button was pressed.");
+					/* READ a page attribute (salted name of the Price per day field) */
+					var price = await request.$context.PDS_UsrPrice_vk9kql4;
+					console.log("Price = ", price);
+					/* WRITE a page attribute (Comment field) */
+					request.$context.UsrComment = "comment from JS code!";
+					/* Pass the request on to the next handler in the chain */
+					return next?.handle(request);
+				}
+			},
+			{
+				/* Handler 2: out-of-the-box request, fires on EVERY page attribute change */
+				request: "crt.HandleViewModelAttributeChangeRequest",
+				handler: async (request, next) => {
+					/* React only to Price per day or Passenger count, otherwise endless loop */
+					if (request.attributeName === "PDS_UsrPrice_vk9kql4" ||
+						request.attributeName === "UsrPassengerCount") {
+						var price = await request.$context.PDS_UsrPrice_vk9kql4;
+						var passengers = await request.$context.UsrPassengerCount;
+						/* Guard: no division by zero */
+						if (passengers > 0) {
+							var ticketPrice = price / passengers;
+							request.$context.PDS_UsrTicketPrice_h0ik8ip = ticketPrice;
+						}
+					}
+					return next?.handle(request);
+				}
+			}
+		]/**SCHEMA_HANDLERS*/,
 		converters: /**SCHEMA_CONVERTERS*/{}/**SCHEMA_CONVERTERS*/,
-		validators: /**SCHEMA_VALIDATORS*/{}/**SCHEMA_VALIDATORS*/
+		validators: /**SCHEMA_VALIDATORS*/{
+			/* Our own validator: minimum comes from a SYSTEM SETTING (settingCode), not hardcoded */
+			"usr.YTValidator": {
+				validator: function (config) {
+					return async function (control) {
+						let value = control.value;
+						/* getByCode returns a Promise, so we await it (that is why the function is async) */
+						let setting = await new sdk.SysSettingsService().getByCode(config.settingCode);
+						let minValue = setting.value;
+						let valueIsCorrect = value >= minValue;
+						var result;
+						if (valueIsCorrect) {
+							result = null;
+						} else {
+							result = {
+								"usr.YTValidator": {
+									message: config.message
+								}
+							};
+						}
+						return result;
+					};
+				},
+				params: [
+					{
+						name: "settingCode"
+					},
+					{
+						name: "message"
+					}
+				],
+				async: true
+			}
+		}/**SCHEMA_VALIDATORS*/
 	};
 });

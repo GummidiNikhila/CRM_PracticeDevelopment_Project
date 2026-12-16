@@ -3,6 +3,9 @@
 	<Group Type="String">
 		<Items>
 			<Item Name="Caption" Value="Yachts list page" />
+			<Item Name="LocalizableStrings.PDS_UsrManager.Value" Value="Manager" />
+			<Item Name="LocalizableStrings.PDS_UsrPricePerDay.Value" Value="Price per day" />
+			<Item Name="LocalizableStrings.PDS_UsrStatus.Value" Value="Status" />
 		</Items>
 	</Group>
 </Resources>
