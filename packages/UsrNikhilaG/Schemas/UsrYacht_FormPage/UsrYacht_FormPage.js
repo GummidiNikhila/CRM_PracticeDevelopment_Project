@@ -11,6 +11,20 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 			},
 			{
 				"operation": "merge",
+				"name": "Tabs",
+				"values": {
+					"styleType": "default",
+					"mode": "tab",
+					"bodyBackgroundColor": "primary-contrast-500",
+					"selectedTabTitleColor": "auto",
+					"tabTitleColor": "auto",
+					"underlineSelectedTabColor": "auto",
+					"headerBackgroundColor": "auto",
+					"allowToggleClose": true
+				}
+			},
+			{
+				"operation": "merge",
 				"name": "GeneralInfoTabContainer",
 				"values": {
 					"gap": {
@@ -51,12 +65,96 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 			},
 			{
 				"operation": "insert",
+				"name": "ActionsButton",
+				"values": {
+					"type": "crt.Button",
+					"caption": "#ResourceString(ActionsButton_caption)#",
+					"color": "default",
+					"disabled": false,
+					"size": "large",
+					"iconPosition": "left-icon",
+					"icon": "actions-button-icon",
+					"visible": true,
+					"clickMode": "menu",
+					"menuItems": []
+				},
+				"parentName": "ActionButtonsContainer",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "AverageYachtTicketPriceMenuItem",
+				"values": {
+					"type": "crt.MenuItem",
+					"caption": "#ResourceString(AverageYachtTicketPriceMenuItem_caption)#",
+					"visible": true,
+					"clicked": {
+						"request": "crt.RunBusinessProcessRequest",
+						"params": {
+							"processName": "UsrYachtAverageTicketPrice",
+							"processRunType": "ForTheSelectedPage",
+							"saveAtProcessStart": true,
+							"showNotification": true,
+							"recordIdProcessParameterName": "YachtId"
+						}
+					}
+				},
+				"parentName": "ActionsButton",
+				"propertyName": "menuItems",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "MenuItemYachtService",
+				"values": {
+					"type": "crt.MenuItem",
+					"caption": "#ResourceString(MenuItemYachtService_caption)#",
+					"icon": "send-test-email-icon",
+					"visible": true,
+					"clicked": {
+						"request": "usr.RunWebServiceRequest"
+					}
+				},
+				"parentName": "ActionsButton",
+				"propertyName": "menuItems",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "UsrImage",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 1,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.ImageInput",
+					"labelPosition": "hidden",
+					"label": "$Resources.Strings.UsrImage",
+					"value": "$UsrImage",
+					"size": "large",
+					"borderRadius": "medium",
+					"positioning": "cover",
+					"visible": true,
+					"readonly": false,
+					"tooltip": "",
+					"customWidth": "100%",
+					"customHeight": "160px"
+				},
+				"parentName": "SideAreaProfileContainer",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
 				"name": "Input_iystq2f",
 				"values": {
 					"layoutConfig": {
 						"column": 1,
+						"row": 2,
 						"colSpan": 1,
-						"row": 1,
 						"rowSpan": 1
 					},
 					"type": "crt.Input",
@@ -66,29 +164,7 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 					"tooltip": "",
 					"readonly": false,
 					"multiline": false,
-					"labelPosition": "auto"
-				},
-				"parentName": "SideAreaProfileContainer",
-				"propertyName": "items",
-				"index": 0
-			},
-			{
-				"operation": "insert",
-				"name": "Price",
-				"values": {
-					"layoutConfig": {
-						"column": 1,
-						"colSpan": 1,
-						"row": 2,
-						"rowSpan": 1
-					},
-					"type": "crt.NumberInput",
-					"label": "$Resources.Strings.PDS_UsrPrice_vk9kql4",
-					"control": "$PDS_UsrPrice_vk9kql4",
-					"readonly": false,
-					"placeholder": "",
-					"labelPosition": "auto",
-					"tooltip": ""
+					"labelPosition": "above"
 				},
 				"parentName": "SideAreaProfileContainer",
 				"propertyName": "items",
@@ -96,7 +172,7 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 			},
 			{
 				"operation": "insert",
-				"name": "UsrImage",
+				"name": "UsrStatus",
 				"values": {
 					"layoutConfig": {
 						"column": 1,
@@ -104,16 +180,19 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 						"colSpan": 1,
 						"rowSpan": 1
 					},
-					"type": "crt.ImageInput",
-					"labelPosition": "auto",
-					"label": "$Resources.Strings.UsrImage",
-					"value": "$UsrImage",
-					"size": "large",
-					"borderRadius": "medium",
-					"positioning": "cover",
+					"type": "crt.ComboBox",
+					"label": "$Resources.Strings.UsrStatus",
+					"labelPosition": "above",
+					"control": "$UsrStatus",
+					"isAddAllowed": false,
+					"showValueAsLink": false,
+					"listActions": [],
+					"controlActions": [],
 					"visible": true,
 					"readonly": false,
-					"tooltip": ""
+					"placeholder": "",
+					"tooltip": "",
+					"valueDetails": "$UsrStatus_ValueDetails"
 				},
 				"parentName": "SideAreaProfileContainer",
 				"propertyName": "items",
@@ -130,11 +209,11 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 					"tooltip": "",
 					"readonly": true,
 					"multiline": false,
-					"labelPosition": "auto",
+					"labelPosition": "above",
 					"layoutConfig": {
 						"column": 1,
-						"colSpan": 1,
 						"row": 4,
+						"colSpan": 1,
 						"rowSpan": 1
 					},
 					"visible": true
@@ -145,26 +224,332 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 			},
 			{
 				"operation": "insert",
-				"name": "UsrTicketPrice",
+				"name": "PeopleIsland",
 				"values": {
-					"type": "crt.NumberInput",
-					"label": "$Resources.Strings.PDS_UsrTicketPrice_h0ik8ip",
-					"control": "$PDS_UsrTicketPrice_h0ik8ip",
-					"readonly": false,
-					"placeholder": "",
-					"labelPosition": "auto",
-					"tooltip": "",
-					"visible": false,
+					"type": "crt.GridContainer",
+					"columns": [
+						"minmax(64px, 1fr)"
+					],
+					"rows": "minmax(max-content, 32px)",
+					"gap": {
+						"columnGap": "large",
+						"rowGap": "none"
+					},
+					"padding": {
+						"top": "medium",
+						"right": "large",
+						"bottom": "medium",
+						"left": "large"
+					},
+					"color": "primary",
+					"borderRadius": "medium",
+					"visible": true,
+					"items": [],
+					"layoutConfig": {
+						"basis": "fit-content"
+					}
+				},
+				"parentName": "SideContainer",
+				"propertyName": "items",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "PeopleIslandTitle",
+				"values": {
+					"type": "crt.Label",
+					"caption": "#ResourceString(PeopleIslandTitle_caption)#",
+					"labelType": "headline-3",
+					"labelThickness": "default",
+					"labelEllipsis": false,
+					"labelColor": "auto",
+					"labelBackgroundColor": "transparent",
+					"labelTextAlign": "start",
+					"visible": true,
 					"layoutConfig": {
 						"column": 1,
+						"row": 1,
 						"colSpan": 1,
-						"row": 5,
 						"rowSpan": 1
 					}
 				},
-				"parentName": "SideAreaProfileContainer",
+				"parentName": "PeopleIsland",
 				"propertyName": "items",
-				"index": 4
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "UsrCaptain",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 2,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.ComboBox",
+					"label": "$Resources.Strings.UsrCaptain",
+					"labelPosition": "above",
+					"control": "$UsrCaptain",
+					"isAddAllowed": true,
+					"showValueAsLink": true,
+					"listActions": [],
+					"controlActions": [],
+					"visible": true,
+					"readonly": false,
+					"placeholder": "",
+					"tooltip": ""
+				},
+				"parentName": "PeopleIsland",
+				"propertyName": "items",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "CaptainEmail",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 3,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.EmailInput",
+					"label": "#ResourceString(CaptainEmail_label)#",
+					"labelPosition": "above",
+					"control": "$UsrCaptainEmail",
+					"readonly": true,
+					"placeholder": "",
+					"tooltip": "",
+					"visible": true
+				},
+				"parentName": "PeopleIsland",
+				"propertyName": "items",
+				"index": 2
+			},
+			{
+				"operation": "insert",
+				"name": "UsrManager",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 4,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.ComboBox",
+					"label": "$Resources.Strings.UsrManager",
+					"labelPosition": "above",
+					"control": "$UsrManager",
+					"isAddAllowed": false,
+					"showValueAsLink": true,
+					"listActions": [],
+					"controlActions": [],
+					"visible": true,
+					"readonly": false,
+					"placeholder": "",
+					"tooltip": ""
+				},
+				"parentName": "PeopleIsland",
+				"propertyName": "items",
+				"index": 3
+			},
+			{
+				"operation": "insert",
+				"name": "YachtPanels",
+				"values": {
+					"type": "crt.FlexContainer",
+					"direction": "column",
+					"gap": "medium",
+					"wrap": "nowrap",
+					"fitContent": true,
+					"color": "transparent",
+					"borderRadius": "none",
+					"padding": {
+						"top": "none",
+						"right": "none",
+						"bottom": "none",
+						"left": "none"
+					},
+					"visible": true,
+					"items": [],
+					"layoutConfig": {
+						"column": 1,
+						"row": 1,
+						"colSpan": 2,
+						"rowSpan": 1
+					}
+				},
+				"parentName": "GeneralInfoTabContainer",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "SpecsPanel",
+				"values": {
+					"type": "crt.ExpansionPanel",
+					"title": "#ResourceString(SpecsPanel_title)#",
+					"toggleType": "default",
+					"togglePosition": "before",
+					"expanded": true,
+					"labelColor": "auto",
+					"fullWidthHeader": false,
+					"titleWidth": 20,
+					"padding": {
+						"top": "small",
+						"bottom": "small",
+						"left": "none",
+						"right": "none"
+					},
+					"fitContent": true,
+					"visible": true,
+					"tools": [],
+					"items": []
+				},
+				"parentName": "YachtPanels",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "SpecsGrid",
+				"values": {
+					"type": "crt.GridContainer",
+					"columns": [
+						"minmax(64px, 1fr)",
+						"minmax(64px, 1fr)"
+					],
+					"rows": "minmax(max-content, 32px)",
+					"gap": {
+						"columnGap": "large",
+						"rowGap": "none"
+					},
+					"padding": {
+						"top": "none",
+						"right": "none",
+						"bottom": "none",
+						"left": "none"
+					},
+					"color": "transparent",
+					"borderRadius": "none",
+					"visible": true,
+					"items": []
+				},
+				"parentName": "SpecsPanel",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "PricingPanel",
+				"values": {
+					"type": "crt.ExpansionPanel",
+					"title": "#ResourceString(PricingPanel_title)#",
+					"toggleType": "default",
+					"togglePosition": "before",
+					"expanded": true,
+					"labelColor": "auto",
+					"fullWidthHeader": false,
+					"titleWidth": 20,
+					"padding": {
+						"top": "small",
+						"bottom": "small",
+						"left": "none",
+						"right": "none"
+					},
+					"fitContent": true,
+					"visible": true,
+					"tools": [],
+					"items": []
+				},
+				"parentName": "YachtPanels",
+				"propertyName": "items",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "PricingGrid",
+				"values": {
+					"type": "crt.GridContainer",
+					"columns": [
+						"minmax(64px, 1fr)",
+						"minmax(64px, 1fr)"
+					],
+					"rows": "minmax(max-content, 32px)",
+					"gap": {
+						"columnGap": "large",
+						"rowGap": "none"
+					},
+					"padding": {
+						"top": "none",
+						"right": "none",
+						"bottom": "none",
+						"left": "none"
+					},
+					"color": "transparent",
+					"borderRadius": "none",
+					"visible": true,
+					"items": []
+				},
+				"parentName": "PricingPanel",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "DetailsPanel",
+				"values": {
+					"type": "crt.ExpansionPanel",
+					"title": "#ResourceString(DetailsPanel_title)#",
+					"toggleType": "default",
+					"togglePosition": "before",
+					"expanded": true,
+					"labelColor": "auto",
+					"fullWidthHeader": false,
+					"titleWidth": 20,
+					"padding": {
+						"top": "small",
+						"bottom": "small",
+						"left": "none",
+						"right": "none"
+					},
+					"fitContent": true,
+					"visible": true,
+					"tools": [],
+					"items": []
+				},
+				"parentName": "YachtPanels",
+				"propertyName": "items",
+				"index": 2
+			},
+			{
+				"operation": "insert",
+				"name": "DetailsGrid",
+				"values": {
+					"type": "crt.GridContainer",
+					"columns": [
+						"minmax(64px, 1fr)"
+					],
+					"rows": "minmax(max-content, 32px)",
+					"gap": {
+						"columnGap": "large",
+						"rowGap": "none"
+					},
+					"padding": {
+						"top": "none",
+						"right": "none",
+						"bottom": "none",
+						"left": "none"
+					},
+					"color": "transparent",
+					"borderRadius": "none",
+					"visible": true,
+					"items": []
+				},
+				"parentName": "DetailsPanel",
+				"propertyName": "items",
+				"index": 0
 			},
 			{
 				"operation": "insert",
@@ -178,16 +563,20 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 					},
 					"type": "crt.NumberInput",
 					"label": "$Resources.Strings.UsrLength",
-					"labelPosition": "auto",
-					"control": "$UsrLength"
+					"labelPosition": "above",
+					"control": "$UsrLength",
+					"visible": true,
+					"readonly": false,
+					"placeholder": "",
+					"tooltip": "#ResourceString(UsrLength_tooltip)#"
 				},
-				"parentName": "GeneralInfoTabContainer",
+				"parentName": "SpecsGrid",
 				"propertyName": "items",
 				"index": 0
 			},
 			{
 				"operation": "insert",
-				"name": "UsrCaptain",
+				"name": "UsrDriveType",
 				"values": {
 					"layoutConfig": {
 						"column": 2,
@@ -196,50 +585,8 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 						"rowSpan": 1
 					},
 					"type": "crt.ComboBox",
-					"label": "$Resources.Strings.UsrCaptain",
-					"labelPosition": "auto",
-					"control": "$UsrCaptain",
-					"isAddAllowed": true,
-					"showValueAsLink": true,
-					"listActions": [],
-					"controlActions": []
-				},
-				"parentName": "GeneralInfoTabContainer",
-				"propertyName": "items",
-				"index": 1
-			},
-			{
-				"operation": "insert",
-				"name": "UsrCrewCount",
-				"values": {
-					"layoutConfig": {
-						"column": 1,
-						"row": 2,
-						"colSpan": 1,
-						"rowSpan": 1
-					},
-					"type": "crt.NumberInput",
-					"label": "$Resources.Strings.UsrCrewCount",
-					"labelPosition": "auto",
-					"control": "$UsrCrewCount"
-				},
-				"parentName": "GeneralInfoTabContainer",
-				"propertyName": "items",
-				"index": 2
-			},
-			{
-				"operation": "insert",
-				"name": "UsrDriveType",
-				"values": {
-					"layoutConfig": {
-						"column": 2,
-						"row": 2,
-						"colSpan": 1,
-						"rowSpan": 1
-					},
-					"type": "crt.ComboBox",
 					"label": "$Resources.Strings.UsrDriveType",
-					"labelPosition": "auto",
+					"labelPosition": "above",
 					"control": "$UsrDriveType",
 					"isAddAllowed": false,
 					"showValueAsLink": false,
@@ -251,9 +598,9 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 					"tooltip": "",
 					"secondaryDisplayValue": "Description"
 				},
-				"parentName": "GeneralInfoTabContainer",
+				"parentName": "SpecsGrid",
 				"propertyName": "items",
-				"index": 3
+				"index": 1
 			},
 			{
 				"operation": "insert",
@@ -261,93 +608,90 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 				"values": {
 					"layoutConfig": {
 						"column": 1,
-						"row": 3,
+						"row": 2,
 						"colSpan": 1,
 						"rowSpan": 1
 					},
 					"type": "crt.NumberInput",
 					"label": "$Resources.Strings.UsrPassengerCount",
-					"labelPosition": "auto",
-					"control": "$UsrPassengerCount"
-				},
-				"parentName": "GeneralInfoTabContainer",
-				"propertyName": "items",
-				"index": 4
-			},
-			{
-				"operation": "insert",
-				"name": "UsrStatus",
-				"values": {
-					"layoutConfig": {
-						"column": 2,
-						"row": 3,
-						"colSpan": 1,
-						"rowSpan": 1
-					},
-					"type": "crt.ComboBox",
-					"label": "$Resources.Strings.UsrStatus",
-					"labelPosition": "auto",
-					"control": "$UsrStatus",
-					"isAddAllowed": false,
-					"showValueAsLink": false,
-					"listActions": [],
-					"controlActions": [],
-					"visible": true,
-					"readonly": false,
-					"placeholder": "",
-					"tooltip": "",
-					"valueDetails": "$UsrStatus_ValueDetails"
-				},
-				"parentName": "GeneralInfoTabContainer",
-				"propertyName": "items",
-				"index": 5
-			},
-			{
-				"operation": "insert",
-				"name": "UsrComment",
-				"values": {
-					"layoutConfig": {
-						"column": 1,
-						"row": 4,
-						"colSpan": 1,
-						"rowSpan": 1
-					},
-					"type": "crt.Input",
-					"multiline": true,
-					"label": "$Resources.Strings.UsrComment",
 					"labelPosition": "above",
-					"control": "$UsrComment",
+					"control": "$UsrPassengerCount",
 					"visible": true,
 					"readonly": false,
 					"placeholder": "",
 					"tooltip": ""
 				},
-				"parentName": "GeneralInfoTabContainer",
+				"parentName": "SpecsGrid",
 				"propertyName": "items",
-				"index": 6
+				"index": 2
 			},
 			{
 				"operation": "insert",
-				"name": "UsrManager",
+				"name": "UsrCrewCount",
 				"values": {
 					"layoutConfig": {
 						"column": 2,
-						"row": 4,
+						"row": 2,
 						"colSpan": 1,
 						"rowSpan": 1
 					},
-					"type": "crt.ComboBox",
-					"label": "$Resources.Strings.UsrManager",
-					"labelPosition": "auto",
-					"control": "$UsrManager",
-					"isAddAllowed": false,
-					"showValueAsLink": true,
-					"listActions": [],
-					"controlActions": []
+					"type": "crt.NumberInput",
+					"label": "$Resources.Strings.UsrCrewCount",
+					"labelPosition": "above",
+					"control": "$UsrCrewCount",
+					"visible": true,
+					"readonly": false,
+					"placeholder": "",
+					"tooltip": ""
 				},
-				"parentName": "GeneralInfoTabContainer",
+				"parentName": "SpecsGrid",
 				"propertyName": "items",
-				"index": 7
+				"index": 3
+			},
+			{
+				"operation": "insert",
+				"name": "Price",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 1,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.NumberInput",
+					"label": "$Resources.Strings.PDS_UsrPrice_vk9kql4",
+					"control": "$PDS_UsrPrice_vk9kql4",
+					"readonly": false,
+					"placeholder": "",
+					"labelPosition": "above",
+					"tooltip": "#ResourceString(Price_tooltip)#"
+				},
+				"parentName": "PricingGrid",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "UsrTicketPrice",
+				"values": {
+					"type": "crt.NumberInput",
+					"label": "$Resources.Strings.PDS_UsrTicketPrice_h0ik8ip",
+					"control": "$PDS_UsrTicketPrice_h0ik8ip",
+					"readonly": true,
+					"placeholder": "",
+					"labelPosition": "above",
+					"tooltip": "#ResourceString(UsrTicketPrice_tooltip)#",
+					"visible": false,
+					"layoutConfig": {
+						"column": 2,
+						"row": 1,
+						"colSpan": 1,
+						"rowSpan": 1
+					}
+				},
+				"parentName": "PricingGrid",
+				"propertyName": "items",
+				"index": 1
 			},
 			{
 				"operation": "insert",
@@ -365,38 +709,39 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 					"selectColumnName": "UsrCategory",
 					"layoutConfig": {
 						"column": 1,
-						"row": 5,
-						"colSpan": 2,
+						"row": 1,
+						"colSpan": 1,
 						"rowSpan": 1
 					},
 					"required": false
 				},
-				"parentName": "GeneralInfoTabContainer",
+				"parentName": "DetailsGrid",
 				"propertyName": "items",
-				"index": 8
+				"index": 0
 			},
 			{
 				"operation": "insert",
-				"name": "CaptainEmail",
+				"name": "UsrComment",
 				"values": {
 					"layoutConfig": {
 						"column": 1,
-						"row": 6,
+						"row": 2,
 						"colSpan": 1,
 						"rowSpan": 1
 					},
-					"type": "crt.EmailInput",
-					"label": "#ResourceString(CaptainEmail_label)#",
-					"labelPosition": "auto",
-					"control": "$UsrCaptainEmail",
-					"readonly": true,
+					"type": "crt.Input",
+					"multiline": true,
+					"label": "$Resources.Strings.UsrComment",
+					"labelPosition": "above",
+					"control": "$UsrComment",
+					"visible": true,
+					"readonly": false,
 					"placeholder": "",
-					"tooltip": "",
-					"visible": true
+					"tooltip": ""
 				},
-				"parentName": "GeneralInfoTabContainer",
+				"parentName": "DetailsGrid",
 				"propertyName": "items",
-				"index": 9
+				"index": 1
 			}
 		]/**SCHEMA_VIEW_CONFIG_DIFF*/,
 		viewModelConfigDiff: /**SCHEMA_VIEW_MODEL_CONFIG_DIFF*/[
@@ -542,6 +887,19 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 						"modelConfig": {
 							"path": "PDS.UsrCaptainEmail"
 						}
+					},
+					"UsrCaptain_List": {
+						"isCollection": true,
+						"modelConfig": {
+							"sortingConfig": {
+								"default": [
+									{
+										"columnName": "Name",
+										"direction": "asc"
+									}
+								]
+							}
+						}
 					}
 				}
 			}
@@ -611,6 +969,32 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 							request.$context.PDS_UsrTicketPrice_h0ik8ip = ticketPrice;
 						}
 					}
+					return next?.handle(request);
+				}
+			},
+			{
+				/* Handler 3 (Day 9): calls our REST service YachtService.GetMaxPriceByDriveTypeId */
+				request: "usr.RunWebServiceRequest",
+				handler: async (request, next) => {
+					console.log("Run web service button works...");
+					/* Drive type is a lookup -> object { value, displayValue }; we need its Id (value) */
+					var driveTypeObject = await request.$context.UsrDriveType;
+					var driveTypeId = "";
+					if (driveTypeObject) {
+						driveTypeId = driveTypeObject.value;
+					}
+					const httpClientService = new sdk.HttpClientService();
+					/* base URL already includes /0 on .NET Framework */
+					const baseUrl = Terrasoft.utils.uri.getConfigurationWebServiceBaseUrl();
+					const transferName = "rest";
+					const serviceName = "YachtService";
+					const methodName = "GetMaxPriceByDriveTypeId";
+					const endpoint = Terrasoft.combinePath(baseUrl, transferName, serviceName, methodName);
+					var params = {
+						driveTypeId: driveTypeId
+					};
+					const response = await httpClientService.post(endpoint, params);
+					console.log("Maximum price: " + response.body.GetMaxPriceByDriveTypeIdResult);
 					return next?.handle(request);
 				}
 			}

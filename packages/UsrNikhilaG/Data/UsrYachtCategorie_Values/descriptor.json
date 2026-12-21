@@ -1,21 +1,14 @@
-{
+﻿{
   "Descriptor": {
     "UId": "610293a4-50e6-4402-9d82-1024a80407ff",
     "Name": "UsrYachtCategorie_Values",
-    "ModifiedOnUtc": "/Date(1797374305000)/",
+    "ModifiedOnUtc": "\/Date(1797374305000)\/",
     "InstallType": 0,
     "Schema": {
       "UId": "e995665b-1f8a-4154-891c-51f3518c22ba",
       "Name": "UsrYachtCategorie"
     },
     "Columns": [
-      {
-        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
-        "IsForceUpdate": false,
-        "IsKey": true,
-        "ColumnName": "Id",
-        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
-      },
       {
         "ColumnUId": "6d1075d4-e2e2-4dcb-b954-368d2177cf97",
         "IsForceUpdate": true,
@@ -29,6 +22,13 @@
         "IsKey": false,
         "ColumnName": "UsrName",
         "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
       }
     ]
   }

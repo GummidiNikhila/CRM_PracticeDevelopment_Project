@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "65d88f46-d036-4951-94d3-b551e778ff15",
+    "Name": "UsrYachtEvents",
+    "ModifiedOnUtc": "\/Date(1797587578000)\/",
+    "ManagerName": "SourceCodeSchemaManager",
+    "Caption": "Yacht events",
+    "DependsOn": []
+  }
+}

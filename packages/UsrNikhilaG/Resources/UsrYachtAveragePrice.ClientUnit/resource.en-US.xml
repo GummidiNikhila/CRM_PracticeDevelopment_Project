@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Yacht average price" />
+			<Item Name="LocalizableStrings.SaveButton_caption.Value" Value="OK" />
+			<Item Name="Parameters.027ce426-36cd-521b-65df-74b7dd96b77c.Caption" Value="SQL text" />
+			<Item Name="Parameters.a4b38b99-81a1-8eeb-4868-477e810fd3f8.Caption" Value="Average price" />
+		</Items>
+	</Group>
+</Resources>

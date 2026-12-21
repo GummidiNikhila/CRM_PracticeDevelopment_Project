@@ -4,6 +4,7 @@
     "Name": "UsrYachtBusinessRule",
     "ModifiedOnUtc": "\/Date(1797406169000)\/",
     "ManagerName": "AddonSchemaManager",
-    "Caption": "Yachts (Business rules)"
+    "Caption": "Yachts (Business rules)",
+    "DependsOn": []
   }
 }

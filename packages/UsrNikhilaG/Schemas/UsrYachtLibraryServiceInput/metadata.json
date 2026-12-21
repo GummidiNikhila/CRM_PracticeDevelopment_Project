@@ -1,0 +1,87 @@
+= MetaData.Schema.UId "81d4c09f-0ec5-4394-87f6-1efe6c9b125e"
+= MetaData.Schema.A2 "UsrYachtLibraryServiceInput"
+= MetaData.Schema.A5 "ae1f9582-d397-4016-b8e5-d2b679c34b63"
++ MetaData.Schema.B2 {
+  "UId": "e92b283d-b7d0-3d80-d753-1c7b618efe70",
+  "A2": "addRecord_avet8tk_caption",
+  "A3": "81d4c09f-0ec5-4394-87f6-1efe6c9b125e",
+  "A4": "81d4c09f-0ec5-4394-87f6-1efe6c9b125e",
+  "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
+}
++ MetaData.Schema.B2 {
+  "UId": "fa373e22-a7b2-79b5-244c-9d682555181a",
+  "A2": "PageTitle_caption",
+  "A3": "81d4c09f-0ec5-4394-87f6-1efe6c9b125e",
+  "A4": "81d4c09f-0ec5-4394-87f6-1efe6c9b125e",
+  "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
+}
++ MetaData.Schema.B2 {
+  "UId": "59e2a9c7-eb10-838d-3254-2d2eb769025d",
+  "A2": "SaveButton_caption",
+  "A3": "81d4c09f-0ec5-4394-87f6-1efe6c9b125e",
+  "A4": "81d4c09f-0ec5-4394-87f6-1efe6c9b125e",
+  "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
+}
+= MetaData.Schema.B2.["ec6cab03-1f08-4d53-9ca9-7a76f4b90b87"].A4 "81d4c09f-0ec5-4394-87f6-1efe6c9b125e"
+= MetaData.Schema.B2.["7ef16282-5424-f01b-7256-9b04a007dc3b"].A4 "81d4c09f-0ec5-4394-87f6-1efe6c9b125e"
+= MetaData.Schema.B2.["0011a5bb-3302-742c-a621-c833f2ec8174"].A4 "81d4c09f-0ec5-4394-87f6-1efe6c9b125e"
+= MetaData.Schema.B2.["67995f5e-d70a-e2a3-5494-a22737ff9c44"].A4 "81d4c09f-0ec5-4394-87f6-1efe6c9b125e"
+= MetaData.Schema.B2.["be578da5-5d7d-ab2f-1e20-3e60b2942dd8"].A4 "81d4c09f-0ec5-4394-87f6-1efe6c9b125e"
+- MetaData.Schema.B2.["3e977072-67fa-588e-d554-1d5c45e71ae9"]
+- MetaData.Schema.B2.["231defdf-a768-e23a-fb30-1af82d65f9f9"]
+~ MetaData.Schema.B2 [
+  "e92b283d-b7d0-3d80-d753-1c7b618efe70",
+  "fa373e22-a7b2-79b5-244c-9d682555181a",
+  "59e2a9c7-eb10-838d-3254-2d2eb769025d",
+  "ec6cab03-1f08-4d53-9ca9-7a76f4b90b87",
+  "7ef16282-5424-f01b-7256-9b04a007dc3b",
+  "0011a5bb-3302-742c-a621-c833f2ec8174",
+  "67995f5e-d70a-e2a3-5494-a22737ff9c44",
+  "be578da5-5d7d-ab2f-1e20-3e60b2942dd8"
+]
+= MetaData.Schema.B6 "190d7a21-9464-46fe-b6cc-8144cda25ead"
+= MetaData.Schema.B8 "10.0.0.801"
+= MetaData.Schema.HD1 "ecdcc8ff-272c-4957-9381-7d74ce17e140"
++ MetaData.Schema.HD15 1
+= MetaData.Schema.HD6 "define('{0}Structure', ['{0}Resources'], function(resources) {{return {{schemaUId:'{2}',schemaName:'{3}',parentSchemaUId:'{4}',extendParent:{5},type:Terrasoft.SchemaType.ANGULAR_SCHEMA,entitySchema:'',name:'',extend:'Terrasoft.model.BaseViewModel',schema:{{leftPanel:[],rightPanel:[],actions:[],analytics:[]}},methods:{{}},controlsConfig:{{}},customBindings:{{}},bindings:{{}},parameters:{{}},schemaVersion:0,optionalProperties:{{}},schemaDifferences:function(){{\n{1}\n}}}};}});"
++ MetaData.Schema.HD11 {
+  "BL1": "Terrasoft.Core.ClientUnitSchemaParameter",
+  "UId": "86e465e5-a6ee-83e3-bcfa-d49022ff1345",
+  "A2": "UsrDriveType",
+  "A3": "81d4c09f-0ec5-4394-87f6-1efe6c9b125e",
+  "A4": "81d4c09f-0ec5-4394-87f6-1efe6c9b125e",
+  "L1": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "L8": {},
+  "L9": "7fbe448e-7bfb-48de-8ba0-7c5f1eded64b",
+  "L11": false
+}
++ MetaData.Schema.HD11 {
+  "BL1": "Terrasoft.Core.ClientUnitSchemaParameter",
+  "UId": "fdd6a5f3-f3a1-1bc2-d23e-f0cebee299d0",
+  "A2": "UsrMaxPassengerCount",
+  "A3": "81d4c09f-0ec5-4394-87f6-1efe6c9b125e",
+  "A4": "81d4c09f-0ec5-4394-87f6-1efe6c9b125e",
+  "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+  "L8": {},
+  "L11": false
+}
++ MetaData.Schema.HD11 {
+  "BL1": "Terrasoft.Core.ClientUnitSchemaParameter",
+  "UId": "7c5bacd2-876b-e6c8-7486-a3dbbc536e56",
+  "A2": "UsrTextParameter1",
+  "A3": "81d4c09f-0ec5-4394-87f6-1efe6c9b125e",
+  "A4": "81d4c09f-0ec5-4394-87f6-1efe6c9b125e",
+  "L1": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "L8": {},
+  "L11": false
+}
+~ MetaData.Schema.HD11 [
+  "86e465e5-a6ee-83e3-bcfa-d49022ff1345",
+  "fdd6a5f3-f3a1-1bc2-d23e-f0cebee299d0",
+  "7c5bacd2-876b-e6c8-7486-a3dbbc536e56"
+]
+- MetaData.Schema.HD2
+- MetaData.Schema.HD9
+- MetaData.Schema.HD10
+- MetaData.Schema.B7
++ MetaData.Schema.B7 false

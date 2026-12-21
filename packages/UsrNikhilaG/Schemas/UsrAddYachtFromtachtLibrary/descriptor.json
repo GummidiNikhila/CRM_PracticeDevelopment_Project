@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "4a63af21-e00d-4c1f-ae27-815ca536dd24",
+    "Name": "UsrAddYachtFromtachtLibrary",
+    "ModifiedOnUtc": "\/Date(1797576968000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Add yacht from yacht service",
+    "DependsOn": []
+  }
+}

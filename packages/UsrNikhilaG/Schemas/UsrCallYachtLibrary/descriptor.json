@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "9e3ec466-e2b5-40e0-878e-75477e5968cf",
+    "Name": "UsrCallYachtLibrary",
+    "ModifiedOnUtc": "\/Date(1797576643000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Call Yacht Library service",
+    "DependsOn": []
+  }
+}

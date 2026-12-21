@@ -29,6 +29,34 @@
   "A4": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
   "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
 }
++ MetaData.Schema.B2 {
+  "UId": "61b28a63-66b3-4662-9786-8de0eb886730",
+  "A2": "CaptainEmail_label",
+  "A3": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A4": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
+}
++ MetaData.Schema.B2 {
+  "UId": "9644f19e-d24a-44ea-b379-61a50c0b0897",
+  "A2": "ActionsButton_caption",
+  "A3": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A4": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
+}
++ MetaData.Schema.B2 {
+  "UId": "b8a047c0-1e1d-4e6e-a2b8-3744cda51f71",
+  "A2": "AverageYachtTicketPriceMenuItem_caption",
+  "A3": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A4": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
+}
++ MetaData.Schema.B2 {
+  "UId": "d2e6055d-b0bb-493a-8904-1716858c7939",
+  "A2": "MenuItemYachtService_caption",
+  "A3": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A4": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
+}
 = MetaData.Schema.B2.["fd9e5bd2-19ad-68b5-1356-fe7b39d36f28"].A4 "4ec13a3a-092d-43e4-9495-3e5359bd92b4"
 = MetaData.Schema.B2.["a77180d7-a9d0-5c7d-a47b-74c0545a1774"].A4 "4ec13a3a-092d-43e4-9495-3e5359bd92b4"
 = MetaData.Schema.B2.["a53e6c9a-741a-21de-9293-9d87d6014595"].A4 "4ec13a3a-092d-43e4-9495-3e5359bd92b4"
@@ -42,8 +70,50 @@
 = MetaData.Schema.B2.["be578da5-5d7d-ab2f-1e20-3e60b2942dd8"].A4 "4ec13a3a-092d-43e4-9495-3e5359bd92b4"
 = MetaData.Schema.B2.["bdd7993a-a255-b4d6-62d6-fe0785da6821"].A4 "4ec13a3a-092d-43e4-9495-3e5359bd92b4"
 + MetaData.Schema.B2 {
-  "UId": "61b28a63-66b3-4662-9786-8de0eb886730",
-  "A2": "CaptainEmail_label",
+  "UId": "1e5710cf-adb5-4353-b8b8-24bbbed1795b",
+  "A2": "PeopleIslandTitle_caption",
+  "A3": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A4": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
+}
++ MetaData.Schema.B2 {
+  "UId": "9c3a1465-05e9-4f00-872d-1a948d5150dd",
+  "A2": "SpecsPanel_title",
+  "A3": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A4": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
+}
++ MetaData.Schema.B2 {
+  "UId": "347091ac-9e98-45ff-8a48-6088725d40c3",
+  "A2": "PricingPanel_title",
+  "A3": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A4": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
+}
++ MetaData.Schema.B2 {
+  "UId": "21d6b7fa-b016-4d80-903f-fab9c78d826a",
+  "A2": "DetailsPanel_title",
+  "A3": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A4": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
+}
++ MetaData.Schema.B2 {
+  "UId": "49606e8a-20f8-43ff-9584-e5145ca6e270",
+  "A2": "UsrLength_tooltip",
+  "A3": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A4": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
+}
++ MetaData.Schema.B2 {
+  "UId": "a625c807-14b6-499c-abe8-ed5be1a1c8dd",
+  "A2": "Price_tooltip",
+  "A3": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A4": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
+  "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
+}
++ MetaData.Schema.B2 {
+  "UId": "455be5d6-3ccf-4880-93df-37e0235f0f05",
+  "A2": "UsrTicketPrice_tooltip",
   "A3": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
   "A4": "4ec13a3a-092d-43e4-9495-3e5359bd92b4",
   "A5": "ae1f9582-d397-4016-b8e5-d2b679c34b63"
@@ -54,6 +124,10 @@
   "3a6f4dae-5abd-f995-d3aa-0556c696f396",
   "5c5202a6-5689-443e-844b-11449ab683c8",
   "57581520-7014-40cf-ab44-f5eff88b6381",
+  "61b28a63-66b3-4662-9786-8de0eb886730",
+  "9644f19e-d24a-44ea-b379-61a50c0b0897",
+  "b8a047c0-1e1d-4e6e-a2b8-3744cda51f71",
+  "d2e6055d-b0bb-493a-8904-1716858c7939",
   "fd9e5bd2-19ad-68b5-1356-fe7b39d36f28",
   "a77180d7-a9d0-5c7d-a47b-74c0545a1774",
   "a53e6c9a-741a-21de-9293-9d87d6014595",
@@ -66,7 +140,13 @@
   "67995f5e-d70a-e2a3-5494-a22737ff9c44",
   "be578da5-5d7d-ab2f-1e20-3e60b2942dd8",
   "bdd7993a-a255-b4d6-62d6-fe0785da6821",
-  "61b28a63-66b3-4662-9786-8de0eb886730"
+  "1e5710cf-adb5-4353-b8b8-24bbbed1795b",
+  "9c3a1465-05e9-4f00-872d-1a948d5150dd",
+  "347091ac-9e98-45ff-8a48-6088725d40c3",
+  "21d6b7fa-b016-4d80-903f-fab9c78d826a",
+  "49606e8a-20f8-43ff-9584-e5145ca6e270",
+  "a625c807-14b6-499c-abe8-ed5be1a1c8dd",
+  "455be5d6-3ccf-4880-93df-37e0235f0f05"
 ]
 = MetaData.Schema.B6 "190d7a21-9464-46fe-b6cc-8144cda25ead"
 = MetaData.Schema.B8 "10.0.0.801"

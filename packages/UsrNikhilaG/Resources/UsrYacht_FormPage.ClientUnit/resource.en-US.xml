@@ -3,11 +3,21 @@
 	<Group Type="String">
 		<Items>
 			<Item Name="Caption" Value="Yachts form page" />
+			<Item Name="LocalizableStrings.ActionsButton_caption.Value" Value="Actions" />
+			<Item Name="LocalizableStrings.AverageYachtTicketPriceMenuItem_caption.Value" Value="Average yacht ticket price" />
 			<Item Name="LocalizableStrings.CaptainEmail_label.Value" Value="Captain email" />
 			<Item Name="LocalizableStrings.Categories_label.Value" Value="Categories" />
+			<Item Name="LocalizableStrings.DetailsPanel_title.Value" Value="Description" />
 			<Item Name="LocalizableStrings.LengthCannotBeLess.Value" Value="This yacht is too short" />
+			<Item Name="LocalizableStrings.MenuItemYachtService_caption.Value" Value="Yacht service" />
+			<Item Name="LocalizableStrings.PeopleIslandTitle_caption.Value" Value="People" />
 			<Item Name="LocalizableStrings.PriceCannotBeLess.Value" Value="Price is too low" />
+			<Item Name="LocalizableStrings.Price_tooltip.Value" Value="Charter price for one day" />
+			<Item Name="LocalizableStrings.PricingPanel_title.Value" Value="Pricing" />
 			<Item Name="LocalizableStrings.PushMeButton_caption.Value" Value="Push me" />
+			<Item Name="LocalizableStrings.SpecsPanel_title.Value" Value="Specifications" />
+			<Item Name="LocalizableStrings.UsrLength_tooltip.Value" Value="Overall length of the yacht" />
+			<Item Name="LocalizableStrings.UsrTicketPrice_tooltip.Value" Value="Calculated automatically: price per day divided by passenger count" />
 		</Items>
 	</Group>
 </Resources>
